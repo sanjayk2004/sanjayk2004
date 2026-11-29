@@ -22,7 +22,7 @@
 
 ## About Me
 
-I'm an **AI &amp; Machine Learning graduate** based in **Kerala, India**, interested in building practical AI-powered applications and full-stack products. I work with the MERN stack and explore computer vision, OCR, and deep learning. I'm currently developing **StartupScout**, a platform for startup discovery and investor networking.
+I'm an **AI &amp; Machine Learning graduate** based in **Kerala, India**, interested in building practical AI-powered applications and full-stack products. I work with the MERN stack and explore computer vision, OCR, and deep learning. I've built an accessibility app for **sign language and Braille learning**, and I'm currently developing **StartupScout**, a platform for startup discovery and investor networking.
 
 ---
 
@@ -30,11 +30,11 @@ I'm an **AI &amp; Machine Learning graduate** based in **Kerala, India**, intere
 
 ### Languages
 
-<img src="https://skillicons.dev/icons?i=python,js,html,css" alt="Python, JavaScript, HTML, and CSS" />
+<img src="https://skillicons.dev/icons?i=python,js,ts,html,css" alt="Python, JavaScript, TypeScript, HTML, and CSS" />
 
 ### Full-Stack Development
 
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,vite,flask" alt="React, Node.js, Express.js, MongoDB, Vite, and Flask" />
+<img src="https://skillicons.dev/icons?i=react,angular,nodejs,express,mongodb,firebase,vite,flask" alt="React, Angular, Node.js, Express.js, MongoDB, Firebase, Vite, and Flask" />
 
 ### AI / Machine Learning
 
@@ -54,11 +54,17 @@ A MERN stack startup discovery and investor networking platform featuring role-b
 
 **Technologies:** React · Node.js · Express.js · MongoDB
 
-### Sign Language &amp; Braille Converter
+### [Sign-Language-Braille-Converter-Cum-Tutor](https://github.com/sanjayk2004/Sign-Language-Braille-Converter-Cum-Tutor)
 
-An accessibility-focused project for sign language recognition, text and audio conversion, text-to-Braille conversion, and Braille OCR.
+An accessibility-focused web app that brings sign language and Braille learning together in one place. It includes:
 
-**Focus:** Computer vision · OCR · Text/audio processing · Braille
+- **ASL detection:** real-time recognition of American Sign Language from the webcam.
+- **Braille converter:** convert text to Braille, or scan an image or PDF with OCR and convert the recognized text.
+- **Tutor:** learn the ASL alphabet and common words with flashcards, lessons, challenges, practice and quizzes.
+
+Built on the open-source [sign.mt](https://github.com/sign/translate) project.
+
+**Technologies:** Angular · TypeScript · Ionic · Firebase · MediaPipe · TensorFlow.js · Tesseract.js
 
 ### [Music Recommendation System](https://github.com/sanjayk2004/music-recommendation-system-using-streamlit)
 
@@ -117,4 +123,3 @@ The snake images are published to the `output` branch by the [contribution snake
 ### 💫 Build • Experiment • Innovate
 
 </div>
-
