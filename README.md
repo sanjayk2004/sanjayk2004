@@ -62,8 +62,6 @@ An accessibility-focused web app that brings sign language and Braille learning 
 - **Braille converter:** convert text to Braille, or scan an image or PDF with OCR and convert the recognized text.
 - **Tutor:** learn the ASL alphabet and common words with flashcards, lessons, challenges, practice and quizzes.
 
-Built on the open-source [sign.mt](https://github.com/sign/translate) project.
-
 **Technologies:** Angular · TypeScript · Ionic · Firebase · MediaPipe · TensorFlow.js · Tesseract.js
 
 ### [Music Recommendation System](https://github.com/sanjayk2004/music-recommendation-system-using-streamlit)
